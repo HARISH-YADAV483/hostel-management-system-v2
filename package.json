@@ -1,0 +1,44 @@
+{
+  "name": "hostel-management-system",
+  "version": "1.0.0",
+  "description": "A comprehensive web application for managing hostel operations including student management, complaints, mess facilities, announcements, and real-time chat",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "vercel-start": "node app.js"
+  },
+  "keywords": ["hostel", "management", "student", "university", "complaints", "mess", "chat", "socket.io", "express", "mongodb"],
+  "author": "Your Name",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.6",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.1",
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "express-socket.io-session": "^1.3.5",
+    "fs": "^0.0.1-security",
+    "http": "^0.0.1-security",
+    "mongoose": "^9.0.2",
+    "multer": "^2.0.2",
+    "path": "^0.12.7",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/hostel-management-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/hostel-management-system/issues"
+  },
+  "homepage": "https://github.com/yourusername/hostel-management-system#readme"
+}
